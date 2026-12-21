@@ -1,0 +1,17 @@
+{
+  "name": "DevJourney \u2014 Software Engineer Academy",
+  "short_name": "DevJourney",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0d20",
+  "theme_color": "#101027",
+  "description": "Your 90-day Software Engineer learning journey.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

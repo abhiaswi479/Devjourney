@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101027">
+<meta name="description" content="Your 90-day Software Engineer learning journey.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>DevJourney — Software Engineer Academy</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><b>DevJourney</b><small>SOFTWARE ENGINEER ACADEMY</small></div></div>
+    <nav>
+      <button class="nav-link active" data-view="dashboard">⌂ <span>Dashboard</span></button>
+      <button class="nav-link" data-view="journey">▦ <span>90-Day Journey</span></button>
+      <button class="nav-link" data-view="progress">◉ <span>My Progress</span></button>
+    </nav>
+    <div class="side-quote"><span>✧</span><p>Small steps every day lead to big achievements.</p><small>YOUR FUTURE STARTS NOW</small></div>
+    <div class="side-foot">Built for your next chapter 🚀</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">YOUR PERSONAL LEARNING SPACE</div><h1 id="pageTitle">Welcome back, Developer! <span>✦</span></h1></div><div class="date-pill" id="todayLabel"></div></header>
+    <section id="dashboardView" class="view">
+      <div class="hero">
+        <div><div class="hero-kicker">YOUR 90-DAY CHALLENGE</div><h2>Build skills.<br><em>Build your future.</em></h2><p>One focused day at a time. Your journey to becoming a professional Software Engineer begins here.</p><button class="primary-btn" id="continueBtn">Continue learning <span>→</span></button></div>
+        <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="code-window"><div class="window-dots">● ● ●</div><div><span class="pink">def</span> become_pro():</div><div class="indent"><span class="blue">skills</span> = learn_daily()</div><div class="indent"><span class="green">return</span> success</div><div class="cursor"></div></div><div class="float-chip chip-top">⚡ 5 hrs / day</div><div class="float-chip chip-bottom">✦ Keep going!</div></div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-icon purple">◈</div><div><small>OVERALL PROGRESS</small><strong id="overallPercent">0%</strong><div class="mini-track"><i id="overallBar"></i></div></div></article>
+        <article class="stat-card"><div class="stat-icon blue">✓</div><div><small>DAYS COMPLETED</small><strong id="daysDone">0 <small>/ 90</small></strong><span class="muted">Keep your streak alive</span></div></article>
+        <article class="stat-card"><div class="stat-icon orange">◷</div><div><small>LEARNING HOURS</small><strong id="hoursDone">0 <small>/ 450</small></strong><span class="muted">Your effort adds up</span></div></article>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">LET'S MAKE TODAY COUNT</div><h2>Today's learning plan</h2></div><button class="text-btn" id="openJourney">View full journey →</button></div>
+      <div class="today-layout">
+        <article class="panel today-panel"><div class="panel-head"><div><span class="tag" id="todayStage">STAGE 01</span><h3 id="todayName">Python Fundamentals</h3><p id="todayTopic">Start with the basics and build confidence.</p></div><div class="day-circle"><b id="todayDay">01</b><small>DAY</small></div></div><div class="task-list" id="todayTasks"></div><div class="today-bottom"><span id="taskCount">0 of 5 tasks complete</span><b id="taskPercent">0%</b></div><div class="progress-track"><i id="todayBar"></i></div></article>
+        <article class="panel focus-panel"><div class="eyebrow">YOUR DAILY COMMITMENT</div><h3>5 hours of focused growth</h3><div class="time-ring"><div><b>05:00</b><small>HOURS / DAY</small></div></div><div class="time-breakdown"><div><span class="dot purple-dot"></span>Theory <b>1 hr</b></div><div><span class="dot blue-dot"></span>Coding <b>1.5 hrs</b></div><div><span class="dot orange-dot"></span>Practice <b>1 hr</b></div><div><span class="dot green-dot"></span>Project <b>1 hr</b></div><div><span class="dot pink-dot"></span>Revision <b>30 min</b></div></div></article>
+      </div>
+      <article class="panel notes-panel"><div class="section-heading compact"><div><div class="eyebrow">SAVE YOUR LEARNING</div><h3>Today's notes</h3></div><span class="saved-label" id="savedLabel">Saved on this device</span></div><textarea id="notes" placeholder="What did you learn today? Write down ideas, questions, or things to revise..."></textarea></article>
+    </section>
+    <section id="journeyView" class="view hidden"><div class="section-heading"><div><div class="eyebrow">YOUR ROADMAP</div><h2>The 90-day journey</h2><p class="muted">Choose a day to see its learning tasks and mark your progress.</p></div><div class="journey-total"><b id="journeyDone">0/90</b><small>DAYS COMPLETED</small></div></div><div id="stages"></div></section>
+    <section id="progressView" class="view hidden"><div class="section-heading"><div><div class="eyebrow">YOUR CONSISTENCY MATTERS</div><h2>Progress overview</h2><p class="muted">Every completed task is a step closer to your goal.</p></div></div><div class="progress-hero panel"><div><div class="eyebrow">TOTAL JOURNEY PROGRESS</div><div class="big-percent" id="progressBig">0%</div><p class="muted">Keep learning. Keep building.</p></div><div class="progress-ring" id="progressRing"><span id="ringText">0%</span></div></div><div class="section-heading smaller"><h2>Stage completion</h2></div><div id="stageProgress" class="stage-progress-list"></div><div class="milestone-grid"><div class="milestone"><span>🌱</span><b>First steps</b><small>Complete your first day</small><i id="mile1">Locked</i></div><div class="milestone"><span>🔥</span><b>Getting consistent</b><small>Complete 15 days</small><i id="mile2">Locked</i></div><div class="milestone"><span>💎</span><b>Halfway there</b><small>Complete 45 days</small><i id="mile3">Locked</i></div><div class="milestone"><span>🏆</span><b>Developer mindset</b><small>Complete all 90 days</small><i id="mile4">Locked</i></div></div></section>
+    <footer>Made with focus & curiosity <span>✦</span> Your 90-day journey starts 22 December 2026</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
